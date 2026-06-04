@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "uv",
+      "args": ["run", "python", "/Users/anika/weather/weather.py"]
+    },
+    "music-releases": {
+      "command": "uv",
+      "args": ["run", "python", "/Users/anika/weather/music_releases.py"]
+    }
+  }
+}
